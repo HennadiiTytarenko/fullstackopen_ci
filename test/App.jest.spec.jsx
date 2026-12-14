@@ -6,7 +6,7 @@ import { BrowserRouter as Router } from 'react-router-dom'
 import App from '../src/App'
 
 jest.mock('axios')
-
+//test for App component
 describe('<App />', () => {
   it('fetches data', async () => {
     axiosMock.get.mockResolvedValueOnce(
